@@ -1,8 +1,8 @@
 # Examen Parcial - Estructuras de Datos
 
 ## Información del Estudiante
-- Nombre: [Tu nombre]
-- Carné: [Tu carné]
+- Nombre: Eddy
+- Carné: 202500054
 - Curso: Estructuras de Datos
 - Catedrático: Ing. Brandon Chitay
 
